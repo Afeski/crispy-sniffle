@@ -1,1 +1,1 @@
-# crispy-sniffle
+# ai-mind-map
